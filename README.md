@@ -35,3 +35,7 @@ go vet ./...
 ```
 
 Set `IOTDB_TEST_DSN` to enable the optional remote smoke test.
+
+## Provenance
+
+This project is the Apache IoTDB counterpart of [`wenj91/taos-driver`](https://github.com/wenj91/taos-driver), a TDengine connector integration. Upstream is licensed under Apache-2.0; any upstream code adapted for IoTDB remains under that license. Attribution is recorded in [NOTICE](NOTICE).
